@@ -211,7 +211,12 @@ Fellow.
 					Scholar</a>]</span></h3>
 		<ul class="pub">
 			<li>
-				<a href="https://arxiv.org/abs/2610.09043"><img alt="CARE" src="assets/care.svg" style="scale: 0.9;"></a>
+				<a class="pic-flipper pic-flipper-hover" href="https://arxiv.org/abs/2610.09043">
+					<span class="pic-flipper-inner">
+						<img class="pic-face pic-back" src="assets/care_tshirt.png" alt="CARE T-shirt">
+						<img class="pic-face pic-front" src="assets/care.svg" alt="CARE" style="scale: 0.9;">
+					</span>
+				</a>
 				<p class="pub-desc" style="margin-right: 15px">
 					<a class="title" href="https://arxiv.org/abs/2610.09043"><strong>Careful Judge: Safe and Efficient Human–AI Collaborative Decision Making</strong></a>
 
@@ -229,7 +234,12 @@ Fellow.
 				</p>
 			</li>
 			<li>
-				<a href="https://arxiv.org/abs/2610.08347"><img alt="Poll" src="assets/poll.png"></a>
+				<a class="pic-flipper pic-flipper-hover" href="https://arxiv.org/abs/2610.08347">
+					<span class="pic-flipper-inner">
+						<img class="pic-face pic-back" src="assets/poll_tshirt.png" alt="Poll T-shirt">
+						<img class="pic-face pic-front" src="assets/poll.png" alt="Poll">
+					</span>
+				</a>
 				<p class="pub-desc">
 					<a class="title" href="https://arxiv.org/abs/2610.08347"><strong>Network Intervention by Polling
 							Strategic Agents</strong></a>
@@ -247,7 +257,12 @@ Fellow.
 				</p>
 			</li>
 			<li>
-				<a href="https://openreview.net/forum?id=OvCyDyW9kU"><img alt="AffPCL" src="assets/affpcl.png"></a>
+				<a class="pic-flipper pic-flipper-hover" href="https://openreview.net/forum?id=OvCyDyW9kU">
+					<span class="pic-flipper-inner">
+						<img class="pic-face pic-back" src="assets/affpcl_tshirt.png" alt="AffPCL T-shirt">
+						<img class="pic-face pic-front" alt="AffPCL" src="assets/affpcl.png">
+					</span>
+				</a>
 				<p class="pub-desc">
 					<a class="title" href="https://openreview.net/forum?id=OvCyDyW9kU"><strong>Personalized Collaborative Learning
 							with Affinity-Based Variance Reduction</strong></a>
@@ -669,7 +684,7 @@ Fellow.
 
 		// Profile photo flip on click, plus a toggle every 300px of downward scroll
 		(function () {
-			const flipper = document.querySelector('.pic-flipper');
+			const flipper = document.querySelector('.pic .pic-flipper');
 			if (!flipper) return;
 			flipper.addEventListener('click', () => {
 				flipper.classList.toggle('flipped');

@@ -105,7 +105,8 @@ h3 {
   transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
   transform-style: preserve-3d;
 }
-.pic-flipper.flipped .pic-flipper-inner {
+.pic-flipper.flipped .pic-flipper-inner,
+.pic-flipper-hover:hover .pic-flipper-inner {
   transform: rotateY(180deg);
 }
 .pic-face {
@@ -113,7 +114,7 @@ h3 {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
-.pic img.pic-back {
+.pic-flipper img.pic-back {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -176,11 +177,22 @@ ul.pub li > a:first-child {
 ul.pub li > img {
   object-fit: cover;
 }
-ul.pub li > a:first-child > img {
+ul.pub li > a:first-child img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+}
+ul.pub li > a.pic-flipper {
+  overflow: visible;
+}
+ul.pub li > a.pic-flipper .pic-flipper-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+ul.pub li > a.pic-flipper .pic-face {
+  border-radius: inherit;
 }
 ul.pub li p {
   margin: 20px;
@@ -206,6 +218,9 @@ ul.pub li p {
     height: unset;
     max-height: 200px;
     min-height: 200px;
+  }
+  ul.pub li > a.pic-flipper {
+    height: 200px;
   }
 }
 
